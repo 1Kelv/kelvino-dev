@@ -24,7 +24,7 @@ const Achievements: React.FC = () => {
       <div className="achievements-container">
         <div className="achievements-header">
           <span className="section-label">Recognition</span>
-          <h2 className="section-title">Achievements & Certifications</h2>
+          <h2 className="section-title">Achievements and Certifications</h2>
         </div>
 
         <div className="achievements-grid">
